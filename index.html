@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bootstrap Introduction - First Lecture</title>
+    
+    <!-- Bootstrap CSS -->
+   <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+   <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/3.4.1/css/bootstrap.min.css">
+  <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+  <script src="https://maxcdn.bootstrapcdn.com/bootstrap/3.4.1/js/bootstrap.min.js"></script>
+    
+    <!-- Bootstrap Icons (optional but nice to have)
+    <link rel="stylesheet" href="bootstrap-icons.css"> -->
+    <style>
+        .carousel-inner > .item > img {
+  margin: 0 auto;     /* Centers the image */
+  display: block;     /* Makes margin auto work */
+  max-height: 500px;  /* Optional: limit height */
+  width: auto;        /* Keeps natural aspect ratio */
+}
+
+    img{ height: 250px;width: 300px;
+
+    }
+
+    body{background-image:url("family.jpeg");
+      font-family: cursive;
+      margin:0;
+      padding: 75px;
+    }
+
+    h1{ background-color: rgba(113, 113, 113, 0.29);
+        font-style: oblique;
+        font-weight: 800;
+        font-family: serif;
+        text-align: center;
+        monospace;cursive;              
+    }
+
+
+    .header {
+      background-color: black;
+      color: purple;
+      padding: 20px;
+      text-align: center;
+    }
+
+    .content {
+      background-color: ;
+      color: purple;
+      padding: 20px;
+      margin-top: 20px;
+      border-radius: 8px;
+      box-shadow: 0 0 10px ;
+    }
+
+    .footer {
+      text-align: center;
+      color: purple;
+      margin-top: 30px;
+      font-size: 0.9em;
+
+    }
+    video { 
+display: block; /* Ensures the video behaves as a block element */
+  margin: 0 auto; /* Sets top/bottom margin to 0 and left/right to auto, centering horizontally */
+  }
+  </style>
+</head>
+<body>
+ <h1>UNIVERSAL HOUSING VOUCHERS</h1>
+        <p class="lead"> Help low-income individuals and families afford housing, regardless of their location or specific housing situation!</p>
+        <div id="myCarousel" class="carousel slide" data-ride="carousel">
+  <!-- Indicators -->
+  <ol class="carousel-indicators">
+    <li data-target="#myCarousel" data-slide-to="0" class="active"></li>
+    <li data-target="#myCarousel" data-slide-to="1"></li>
+   
+  </ol>
+
+  <!-- Wrapper for slides -->
+  <div class="carousel-inner">
+    <div class="item active">
+      <img src="public.jpeg" alt="Chania">
+      <div class="carousel-caption">
+        <h3> </h3>
+        <p>A study found if housing vouchers were fully funded and accepted, poverty would drop by 13%</p>
+      </div>
+    </div>
+
+    <div class="item">
+      <img src="court.jpeg" alt="Chicago">
+      <div class="carousel-caption">
+        <h3></h3>
+        <p>In 2018, federal rental assistance programs lifted 3 million people above the poverty line, according to the Sumplemental Poverty Measure.</p>
+      </div>
+    </div>
+
+    
+  </div>
+
+  <!-- Left and right controls -->
+  <a class="left carousel-control" href="#myCarousel" data-slide="prev">
+    <span class="glyphicon glyphicon-chevron-left"></span>
+    <span class="sr-only">Previous</span>
+  </a>
+  <a class="right carousel-control" href="#myCarousel" data-slide="next">
+    <span class="glyphicon glyphicon-chevron-right"></span>
+    <span class="sr-only">Next</span>
+  </a>
+</div>
+ <hr class="my-5">
+        <video controls>
+            <source src="housing.mp4" type="video/mp4">
+                error
+        </video>
+
+<hr class="my-5">
+        
+        <!-- Section 5: The Grid System -->
+        <h2>WHY UNIVERSAL</h2>
+        
+        
+        <div class="row mb-3">
+            <div class="col-md-12 p-3 bg-secondary text-white">The United States of America, land of the free? Well we need to address the basic human needs. We need a foundation for individuals and families to thrive! We very much lack in social equity and equality. There are many individuals who are excluded from stable housing and the worst argument is to promote self sufficiency. Everyone is not blessed with the same opportunities! With that being said, we need to start somewhere.  </div>
+        
+        
+      
+        <div class="row">
+
+            <div class="col-md-4 align-items-center mb-3">
+                <div class="card">
+                    <img src="house.jpeg" class="card-img-top" alt="Placeholder">
+                    <div class="card-body">
+                        <h5 class="card-title">FOOD FOR THOUGHT</h5>
+                        <p class="card-text">Universal low-income housing is crucial because it addresses a fundamental human need, promotes social equity, and fosters economic stability. Providing safe, affordable housing reduces homelessness, improves health, educational outcomes, and strengthens communities. We need to break cycles of poverty and increases economic mobility for future generations. 
+</p>
+                        <a href="#" class="btn btn-primary"> More Info </a>
+                    </div>
+                      </div>
+                        </div>
+
+  
+  
+         <hr class="my-5">
+        
+        <!-- Section 8: Forms -->
+        <h2>Sign Petition</h2>
+        <form class="row g-3">
+            <div class="col-md-6">
+                <label for="inputEmail" class="form-label">Email</label>
+                <input type="email" class="form-control" id="inputEmail" placeholder="your@email.com">
+            </div>
+            <div class="col-md-6">
+                <label for="inputPassword" class="form-label">Password</label>
+                <input type="password" class="form-control" id="inputPassword">
+            </div>
+            <div class="col-12">
+                <label for="inputAddress" class="form-label">Address</label>
+                <input type="text" class="form-control" id="inputAddress" placeholder="1234 Main St">
+            </div>
+            <div class="col-md-6">
+                <label for="inputCity" class="form-label">City</label>
+                <input type="text" class="form-control" id="inputCity">
+            </div>
+            <div class="col-md-4">
+                <label for="inputState" class="form-label">State</label>
+                <select id="inputState" class="form-select">
+                    <option selected>Choose...</option>
+                    <option>Washington DC</option>
+                    <option>Maryland</option>
+                    <option>Virginia</option>
+                    </select>
+            </div>
+            <div class="col-md-2">
+                <label for="inputZip" class="form-label">Zip Code</label>
+                <input type="text" class="form-control" id="inputZip">
+            </div>
+            <div class="col-12">
+                <div class="form-check">
+                    <input class="form-check-input" type="checkbox" id="gridCheck">
+                    <label class="form-check-label" for="gridCheck">
+                        I agree to the terms
+                    </label>
+                </div>
+            </div>
+            <div class="col-12">
+                <button type="submit" class="btn btn-primary">Sign Up</button>
+            </div>
+        </form>
+        </body>
+
+        </html> 
+                
+        
+        
+       
+        
+        
